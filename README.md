@@ -47,6 +47,7 @@
 * [Oracle Cloud - Setting up a Server on the "Always Free" Tier](https://ryanharrison.co.uk/2023/01/28/oracle-cloud-free-server.html) (2023-01) covers signup, instance creation and login into the VM with many screenshots
 * [Build Your Own Free VPN with Oracle Cloud](https://thoughtrealm.medium.com/build-your-own-free-vpn-with-oracle-cloud-d6455f882cb0) (2022-09) covers setting up a Wireguard VPN using [PiVPN](https://www.pivpn.io/), with any screenshots as well; notable for covering VCN creation and Security List adjustments
 * [Oracle Free Tier VPS - Best Practices](https://blog.johnswitzerland.com/oracle-free-tier-tailscale/) (2023-01) gives good tips such as setting up a password for your instance user account, enabling Tailscale to SSH, backing up...
+* [Oracle Cloud Free Tier WireGuard VPN](https://www.vpnsmith.com/en/blog/oracle-cloud-free-tier-wireguard-vpn-2026) (2026-12) covers WireGuard on an Always Free instance without PiVPN; notable for the two causes of "handshake never completes": the UDP 51820 ingress rule in the Security List and the iptables INPUT REJECT rule that Oracle's Ubuntu images ship with, plus a tcpdump test to tell them apart
 
 ### YouTube playlists
 
